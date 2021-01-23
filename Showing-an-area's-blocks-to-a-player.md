@@ -11,5 +11,4 @@ public void onSneak(PlayerToggleSneakEvent event) {
 ```
 
 ## Demonstration of results:
-
-![Player joining and leaving from a world area](https://github.com/xXNurioXx/GrechWorldAreas/blob/master/documentation/images/area-show-barrier.gif)
+<img src="https://github.com/xXNurioXx/GrechWorldAreas/blob/master/documentation/images/area-show-barrier.gif" alt="Player joining and leaving from a world area" width="100%"/>
