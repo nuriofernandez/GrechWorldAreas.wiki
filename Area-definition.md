@@ -1,5 +1,3 @@
-# Area definition
-
 ```yml
 name: "Redo"
 uuid: "63b4809c-b73e-4a26-a106-4e722fe9c454"
